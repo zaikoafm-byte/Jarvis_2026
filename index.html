@@ -136,7 +136,7 @@
     .logo-slot-kraft{
       margin-top: 35px;
       height: 160px;
-      width:125px;
+      width:230px;      /* antes 125px: más ancho para que no pise a DHL */
     }
 
     .logo-dhl,
@@ -163,10 +163,10 @@
     }
 
     .logo-kraft{
-      height:175px; /* TAMAÑO INDEPENDIENTE KRAFT */
+      height:75px; /* TAMAÑO INDEPENDIENTE ROYAL CANIN (antes 175px) */
       animation:
-        logoIntroKraft 1.05s ease .14s forwards,
-        kraftGlow 7s ease-in-out 1.3s infinite;
+      logoIntroKraft 1.05s ease .14s forwards,
+      kraftGlow 7s ease-in-out 1.3s infinite;
       filter:drop-shadow(0 0 8px rgba(92,231,255,.10));
     }
 
@@ -2124,7 +2124,7 @@ onclick="openFile('Wi/WI%20WHS/Outbound/Allocado%20Wave%20%20WI-158162.PDF')">
 
   return [
 
-    `${getGreeting()} Bienvenido a DHL Supply Chain Kraft Heinz.`,
+    `${getGreeting()} Bienvenido a DHL Supply Chain DANCO.`,
 
     "Mi nombre es Jarvis. Soy el asistente virtual de la operación y estoy aquí para ayudarte durante tu recorrido.",
 
